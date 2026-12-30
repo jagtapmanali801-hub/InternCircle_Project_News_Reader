@@ -1,0 +1,11 @@
+InternCircle Project 10 — Test checklist
+
+[ ] At least 8 sample articles load from the JSON string.
+[ ] Each list card shows image, title, summary and date.
+[ ] Tapping a card opens its detail screen.
+[ ] The image uses a matching Hero tag on list and detail screens.
+[ ] Favourite heart toggles on and off.
+[ ] Saved filter shows only favourite articles.
+[ ] Pull-to-refresh completes and displays "Articles refreshed".
+[ ] Invalid JSON is caught and a friendly retry message is shown.
+[ ] Broken image URL shows a placeholder icon.
